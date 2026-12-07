@@ -1,13 +1,13 @@
 {
   "meta": {
-    "snapshot_id": "staging-20261207T185248-43fa5ef8",
-    "previous_snapshot_id": "staging-20261207T184747-a9296442",
+    "snapshot_id": "staging-20261207T185733-c668c70e",
+    "previous_snapshot_id": "staging-20261207T185248-43fa5ef8",
     "dataset_version": "car-wash-v3-7-3",
     "product_version": "3.7.3",
     "public_ui_fingerprint": "303235efa15028cb9f95b2248a03ca436b0394004608461077bbfb46881d87a9",
-    "created_at": "2026-12-07T18:52:48.586876+00:00",
-    "activated_at": "2026-12-07T18:52:48.586876+00:00",
-    "case_count": 36,
+    "created_at": "2026-12-07T18:57:33.236514+00:00",
+    "activated_at": "2026-12-07T18:57:33.236514+00:00",
+    "case_count": 37,
     "release_profile": "INTERNAL_FULL",
     "asset_mode": "INTERNAL_REFERENCE_OR_GENERATED",
     "asset_generator_version": null,
@@ -211,7 +211,8 @@
       "case-a6483fa8f15cdb49": "editorial-e09a5579ffbd4f19",
       "case-1ac4d4e7a3cf0e9a": "editorial-6205fd99751142a0",
       "case-cd5ae3b3f534d624": "editorial-18e0183fc06f4e50",
-      "case-86955e3dc13eeace": "editorial-c8410b46769a44ec"
+      "case-86955e3dc13eeace": "editorial-c8410b46769a44ec",
+      "case-8e789449c5676c21": "editorial-8edd609f6187490b"
     },
     "primary_collection": "Washington and Pacific Northwest",
     "external_collection": "Transferable Examples from Other Regions",
@@ -3689,6 +3690,73 @@
       "hazard_color": "#7A8492",
       "display_order": 36,
       "asset_filename": "case-3e0c38127a7c-paris-cooling.svg",
+      "asset_alt": "Illustration of shaded urban cooling streets and planted public space.",
+      "asset_attribution": "Local CAR-WASH generated illustration; not a documentary photograph.",
+      "asset_license": "PROJECT_GENERATED",
+      "asset_width": 1600,
+      "asset_height": 900,
+      "asset_focal_point": "center",
+      "asset_checksum": "5433be3fd1ef0d2e370f2b2d84b2359202a8701141122e5ca8776033b4cad8d2",
+      "asset_variants": []
+    },
+    {
+      "title": "Virginia Electric and Power Company d/b/a Dominion Energy Virginia, Allegheny Generating Company, and Bath County Energy, LLC; Notice of Revised Schedule for Environmental Assessment",
+      "summary": "",
+      "location": "",
+      "region": "",
+      "hazards": [
+        "COMPOUND_MULTI_HAZARD"
+      ],
+      "themes": [
+        "INFRASTRUCTURE_ENERGY"
+      ],
+      "climate_mechanism": "",
+      "adaptation_action": "",
+      "implementation_stage": "Planning and design",
+      "outcomes": [],
+      "transferability": "",
+      "limitations": "No measured outcome may be claimed unless the original source reports it.",
+      "last_source_checked_at": "",
+      "source_url": "https://www.federalregister.gov/documents/2026/10/27/2026-21868/virginia-electric-and-power-company-dba-dominion-energy-virginia-allegheny-generating-company-and",
+      "image_url": "",
+      "image_attribution": "",
+      "image_focal_point": "center",
+      "lead_organization": "",
+      "partners": [
+        "Not yet recorded"
+      ],
+      "public_id": "case-3c1b1b716837",
+      "slug": "case-3c1b1b716837",
+      "collection": "Transferable Examples from Other Regions",
+      "reported_outcomes": [],
+      "region_tags": [
+        "UNITED_STATES_OTHER"
+      ],
+      "location_types": [
+        "REGIONAL"
+      ],
+      "geographic_scale": "CITY_COUNTY",
+      "adaptation_strategies": [
+        "ASSESSMENT_PLANNING"
+      ],
+      "lead_organization_types": [
+        "MULTI_PARTNER"
+      ],
+      "partner_organization_types": [],
+      "public_copy_version": "public-copy-draft-v2",
+      "taxonomy_version": "case-taxonomy-v1",
+      "claim_status": "NOT_EVALUATED",
+      "preview_target": false,
+      "latitude": null,
+      "longitude": null,
+      "location_precision": "UNRESOLVED",
+      "coordinate_status": "NEEDS_LOCATION_REVIEW",
+      "primary_hazard": "OTHER_ADAPTATION",
+      "map_visible": true,
+      "hazard_label": "Other adaptation",
+      "hazard_color": "#7A8492",
+      "display_order": 37,
+      "asset_filename": "case-3c1b1b716837-paris-cooling.svg",
       "asset_alt": "Illustration of shaded urban cooling streets and planted public space.",
       "asset_attribution": "Local CAR-WASH generated illustration; not a documentary photograph.",
       "asset_license": "PROJECT_GENERATED",

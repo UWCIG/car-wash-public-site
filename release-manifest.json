@@ -1,8 +1,8 @@
 {
   "schema": "car-wash-public-release-manifest-v1",
-  "snapshot_id": "staging-20261207T185248-43fa5ef8",
-  "generated_at": "2026-12-07T18:52:48.586876+00:00",
-  "case_count": 36,
+  "snapshot_id": "staging-20261207T185733-c668c70e",
+  "generated_at": "2026-12-07T18:57:33.236514+00:00",
+  "case_count": 37,
   "release_profile": "INTERNAL_FULL",
   "visibility": "local-editorial-preview-only",
   "production_deployment": "DISABLED",
@@ -45,7 +45,8 @@
     "case-a6483fa8f15cdb49": "editorial-e09a5579ffbd4f19",
     "case-1ac4d4e7a3cf0e9a": "editorial-6205fd99751142a0",
     "case-cd5ae3b3f534d624": "editorial-18e0183fc06f4e50",
-    "case-86955e3dc13eeace": "editorial-c8410b46769a44ec"
+    "case-86955e3dc13eeace": "editorial-c8410b46769a44ec",
+    "case-8e789449c5676c21": "editorial-8edd609f6187490b"
   },
   "case_removal_proofs": {
     "case-11c6d184d7c59fbc": {
@@ -209,11 +210,11 @@
   "public_index": {
     "schema": "car-wash-public-index-manifest-v1",
     "path": "public-data/manifest.json",
-    "active_public_count": 36,
+    "active_public_count": 37,
     "shard_count": 1,
     "delta": {
       "changed_public_ids": [
-        "case-3e0c38127a7c"
+        "case-3c1b1b716837"
       ],
       "removed_public_ids": [],
       "changed_shards": [
@@ -258,6 +259,7 @@
     "assets/case-5d4fa7dff381-invasive-plants.svg": "6875629b9bb3a20620f5f430093d80af149470b9181120cc708b004dccbdbe93",
     "assets/case-fdb8b0cdf978-wildfire-strategy.svg": "9066c58636525f53585278cfe0de16b2a4b314b29666df3da281cd1a6dee8092",
     "assets/case-10c71b335a95-paris-cooling.svg": "5433be3fd1ef0d2e370f2b2d84b2359202a8701141122e5ca8776033b4cad8d2",
-    "assets/case-3e0c38127a7c-paris-cooling.svg": "5433be3fd1ef0d2e370f2b2d84b2359202a8701141122e5ca8776033b4cad8d2"
+    "assets/case-3e0c38127a7c-paris-cooling.svg": "5433be3fd1ef0d2e370f2b2d84b2359202a8701141122e5ca8776033b4cad8d2",
+    "assets/case-3c1b1b716837-paris-cooling.svg": "5433be3fd1ef0d2e370f2b2d84b2359202a8701141122e5ca8776033b4cad8d2"
   }
 }
