@@ -1,8 +1,8 @@
 {
   "schema": "car-wash-public-release-manifest-v1",
-  "snapshot_id": "staging-20261207T184238-f268e08b",
-  "generated_at": "2026-12-07T18:42:38.294659+00:00",
-  "case_count": 36,
+  "snapshot_id": "staging-20261207T184747-a9296442",
+  "generated_at": "2026-12-07T18:47:48.090234+00:00",
+  "case_count": 35,
   "release_profile": "INTERNAL_FULL",
   "visibility": "local-editorial-preview-only",
   "production_deployment": "DISABLED",
@@ -44,7 +44,6 @@
     "case-702cf2b2336c1439": "editorial-fa2f861ae92a4f33",
     "case-a6483fa8f15cdb49": "editorial-e09a5579ffbd4f19",
     "case-1ac4d4e7a3cf0e9a": "editorial-6205fd99751142a0",
-    "case-1b8e8c4842922d2e": "editorial-f908bbcd260040e4",
     "case-cd5ae3b3f534d624": "editorial-18e0183fc06f4e50"
   },
   "case_removal_proofs": {
@@ -107,6 +106,11 @@
       "action": "WITHDRAW",
       "lifecycle_event_id": "lifecycle-fb97b145caf241fe",
       "expected_public_version": "editorial-d881665f55b94059"
+    },
+    "case-1b8e8c4842922d2e": {
+      "action": "WITHDRAW",
+      "lifecycle_event_id": "lifecycle-85983b2d1e6f49af",
+      "expected_public_version": "editorial-f908bbcd260040e4"
     }
   },
   "site_revision_id": "site-revision-c2bddf74fe456c36-b20016e5",
@@ -204,13 +208,13 @@
   "public_index": {
     "schema": "car-wash-public-index-manifest-v1",
     "path": "public-data/manifest.json",
-    "active_public_count": 36,
+    "active_public_count": 35,
     "shard_count": 1,
     "delta": {
-      "changed_public_ids": [
-        "case-10c71b335a95"
+      "changed_public_ids": [],
+      "removed_public_ids": [
+        "case-8af5cf94f607"
       ],
-      "removed_public_ids": [],
       "changed_shards": [
         "index/0000.json"
       ]
@@ -254,5 +258,6 @@
     "assets/case-fdb8b0cdf978-wildfire-strategy.svg": "9066c58636525f53585278cfe0de16b2a4b314b29666df3da281cd1a6dee8092",
     "assets/case-8af5cf94f607-paris-cooling.svg": "5433be3fd1ef0d2e370f2b2d84b2359202a8701141122e5ca8776033b4cad8d2",
     "assets/case-10c71b335a95-paris-cooling.svg": "5433be3fd1ef0d2e370f2b2d84b2359202a8701141122e5ca8776033b4cad8d2"
-  }
+  },
+  "previous_snapshot_id": "staging-20261207T184238-f268e08b"
 }
