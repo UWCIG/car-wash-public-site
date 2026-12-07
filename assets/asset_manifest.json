@@ -1598,24 +1598,6 @@
     "width": 960
   },
   {
-    "alt_text": "Illustration of a shoreline planning landscape with tidal water and protected road access.",
-    "asset_id": "asset-case-b1bd5683b57a",
-    "asset_role": "CARD",
-    "attribution": "Local CAR-WASH generated illustration; not a documentary photograph.",
-    "case_id": "case-b1bd5683b57a",
-    "focal_point": "center",
-    "height": 900,
-    "last_verified_at": "2026-11-16T22:14:02.568522+00:00",
-    "license_name": "PROJECT_GENERATED",
-    "license_url": null,
-    "mime_type": "image/svg+xml",
-    "public_export_path": "assets/case-b1bd5683b57a-island-sea-level.svg",
-    "rights_status": "GENERATED_FALLBACK",
-    "sha256": "d268a3615b591754fd7c70c78dadd8233d26feb7142661b53c17019bc99921cb",
-    "source_url": null,
-    "width": 1600
-  },
-  {
     "alt_text": "Illustration of a restored riparian landscape with native vegetation and water.",
     "asset_id": "asset-case-ff03cf75659e",
     "asset_role": "CARD",

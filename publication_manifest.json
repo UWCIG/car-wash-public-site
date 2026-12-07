@@ -1,12 +1,12 @@
 {
-  "snapshot_id": "staging-20261207T185733-c668c70e",
-  "previous_snapshot_id": "staging-20261207T185248-43fa5ef8",
+  "snapshot_id": "staging-20261207T191238-9a3f2e3b",
+  "previous_snapshot_id": "staging-20261207T185733-c668c70e",
   "dataset_version": "car-wash-v3-7-3",
   "product_version": "3.7.3",
   "public_ui_fingerprint": "303235efa15028cb9f95b2248a03ca436b0394004608461077bbfb46881d87a9",
-  "created_at": "2026-12-07T18:57:33.236514+00:00",
-  "activated_at": "2026-12-07T18:57:33.236514+00:00",
-  "case_count": 37,
+  "created_at": "2026-12-07T19:12:38.330593+00:00",
+  "activated_at": "2026-12-07T19:12:38.330593+00:00",
+  "case_count": 36,
   "release_profile": "INTERNAL_FULL",
   "asset_mode": "INTERNAL_REFERENCE_OR_GENERATED",
   "asset_generator_version": null,
@@ -14,7 +14,7 @@
   "visibility": "local-editorial-preview-only",
   "production_deployment": "DISABLED",
   "approval_boundary": "Internal editorial preview only; human review and publication approval are still required.",
-  "source_commit_sha": "383a050fbfb24e7eec0ab7a45d036cfb753711f1",
+  "source_commit_sha": "a99e07d1a227a9e35e771a9810225075fdb2e474",
   "public_schema_version": "public-case-copy-v1",
   "taxonomy_version": "case-taxonomy-v1",
   "render_mode": "INTERNAL_STAGING",
@@ -172,6 +172,11 @@
       "action": "WITHDRAW",
       "lifecycle_event_id": "lifecycle-85983b2d1e6f49af",
       "expected_public_version": "editorial-f908bbcd260040e4"
+    },
+    "case-702cf2b2336c1439": {
+      "action": "WITHDRAW",
+      "lifecycle_event_id": "lifecycle-c695190052bb4cae",
+      "expected_public_version": "editorial-fa2f861ae92a4f33"
     }
   },
   "exact_case_versions": {
@@ -206,7 +211,6 @@
     "case-881c1ce62e735c55": "editorial-266fa8aa8d2c4946",
     "case-005142a5bc7ab08b": "editorial-b88bdd17c92d458b",
     "case-88982690711cb588": "editorial-b26792d457e54189",
-    "case-702cf2b2336c1439": "editorial-fa2f861ae92a4f33",
     "case-a6483fa8f15cdb49": "editorial-e09a5579ffbd4f19",
     "case-1ac4d4e7a3cf0e9a": "editorial-6205fd99751142a0",
     "case-cd5ae3b3f534d624": "editorial-18e0183fc06f4e50",
@@ -219,13 +223,13 @@
   "public_index": {
     "schema": "car-wash-public-index-manifest-v1",
     "path": "public-data/manifest.json",
-    "active_public_count": 37,
+    "active_public_count": 36,
     "shard_count": 1,
     "delta": {
-      "changed_public_ids": [
-        "case-3c1b1b716837"
+      "changed_public_ids": [],
+      "removed_public_ids": [
+        "case-b1bd5683b57a"
       ],
-      "removed_public_ids": [],
       "changed_shards": [
         "index/0000.json"
       ]
