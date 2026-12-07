@@ -1,11 +1,11 @@
 {
-  "snapshot_id": "staging-20261124T213109-56d64c21",
-  "previous_snapshot_id": "staging-20261124T212559-58d2b20b",
+  "snapshot_id": "staging-20261207T184238-f268e08b",
+  "previous_snapshot_id": "staging-20261124T213109-56d64c21",
   "dataset_version": "car-wash-v3-7-3",
   "product_version": "3.7.3",
   "public_ui_fingerprint": "303235efa15028cb9f95b2248a03ca436b0394004608461077bbfb46881d87a9",
-  "created_at": "2026-11-24T21:31:09.282461+00:00",
-  "activated_at": "2026-11-24T21:31:09.282461+00:00",
+  "created_at": "2026-12-07T18:42:38.294659+00:00",
+  "activated_at": "2026-12-07T18:42:38.294659+00:00",
   "case_count": 36,
   "release_profile": "INTERNAL_FULL",
   "asset_mode": "INTERNAL_REFERENCE_OR_GENERATED",
@@ -205,7 +205,7 @@
     "case-a6483fa8f15cdb49": "editorial-e09a5579ffbd4f19",
     "case-1ac4d4e7a3cf0e9a": "editorial-6205fd99751142a0",
     "case-1b8e8c4842922d2e": "editorial-f908bbcd260040e4",
-    "case-cd5ae3b3f534d624": "editorial-9718cb925ef7426f"
+    "case-cd5ae3b3f534d624": "editorial-18e0183fc06f4e50"
   },
   "primary_collection": "Washington and Pacific Northwest",
   "external_collection": "Transferable Examples from Other Regions",
