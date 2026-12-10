@@ -1652,24 +1652,6 @@
     "width": 1600
   },
   {
-    "alt_text": "Illustration of managed vegetation and restored native habitat.",
-    "asset_id": "asset-case-5d4fa7dff381",
-    "asset_role": "CARD",
-    "attribution": "Local CAR-WASH generated illustration; not a documentary photograph.",
-    "case_id": "case-5d4fa7dff381",
-    "focal_point": "center",
-    "height": 900,
-    "last_verified_at": "2026-11-16T22:14:02.570408+00:00",
-    "license_name": "PROJECT_GENERATED",
-    "license_url": null,
-    "mime_type": "image/svg+xml",
-    "public_export_path": "assets/case-5d4fa7dff381-invasive-plants.svg",
-    "rights_status": "GENERATED_FALLBACK",
-    "sha256": "6875629b9bb3a20620f5f430093d80af149470b9181120cc708b004dccbdbe93",
-    "source_url": null,
-    "width": 1600
-  },
-  {
     "alt_text": "Illustration of a wildfire-resilient utility and forest-edge landscape.",
     "asset_id": "asset-case-fdb8b0cdf978",
     "asset_role": "CARD",
