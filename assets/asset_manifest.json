@@ -1652,24 +1652,6 @@
     "width": 1600
   },
   {
-    "alt_text": "Illustration of a depaved neighborhood street with trees and rain gardens.",
-    "asset_id": "asset-case-6099151569cc",
-    "asset_role": "CARD",
-    "attribution": "Local CAR-WASH generated illustration; not a documentary photograph.",
-    "case_id": "case-6099151569cc",
-    "focal_point": "center",
-    "height": 900,
-    "last_verified_at": "2026-11-16T22:14:02.570029+00:00",
-    "license_name": "PROJECT_GENERATED",
-    "license_url": null,
-    "mime_type": "image/svg+xml",
-    "public_export_path": "assets/case-6099151569cc-portland-depaving.svg",
-    "rights_status": "GENERATED_FALLBACK",
-    "sha256": "f2f1dcffb6615ef795a175ee9a9e3ecb18748ab829b7c49c475dd701fd2cee0a",
-    "source_url": null,
-    "width": 1600
-  },
-  {
     "alt_text": "Illustration of managed vegetation and restored native habitat.",
     "asset_id": "asset-case-5d4fa7dff381",
     "asset_role": "CARD",
