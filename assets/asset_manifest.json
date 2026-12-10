@@ -1616,24 +1616,6 @@
     "width": 1600
   },
   {
-    "alt_text": "Illustration of a schoolyard cooling landscape with trees, shade, and permeable ground.",
-    "asset_id": "asset-case-bcea2b291dd5",
-    "asset_role": "CARD",
-    "attribution": "Local CAR-WASH generated illustration; not a documentary photograph.",
-    "case_id": "case-bcea2b291dd5",
-    "focal_point": "center",
-    "height": 900,
-    "last_verified_at": "2026-11-16T22:14:02.569289+00:00",
-    "license_name": "PROJECT_GENERATED",
-    "license_url": null,
-    "mime_type": "image/svg+xml",
-    "public_export_path": "assets/case-bcea2b291dd5-oasis-schoolyard.svg",
-    "rights_status": "GENERATED_FALLBACK",
-    "sha256": "4436b7fa863e2c34dcea98fadb83a3b055d590d679c96119511df8fb8183531a",
-    "source_url": null,
-    "width": 1600
-  },
-  {
     "alt_text": "Illustration of a restored shoreline with planted edge protection and waves.",
     "asset_id": "asset-case-b4c7ff13c6f3",
     "asset_role": "CARD",
