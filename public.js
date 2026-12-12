@@ -84,7 +84,10 @@ function createPublicSnapshotCheck({snapshotId, manifestUrl, fetchJson, currentU
       else if (kind === "shard") url = `/api/public/index/${encodeURIComponent(value)}`;
       else if (kind === "case") url = `/api/public/case/${encodeURIComponent(value)}`;
     }
-    const response = await fetch(url, {headers:{Accept:"application/json"}});
+    // A page reload does not invalidate the shared manifest or index URLs.
+    if (fileMode && kind === "manifest") url += "?_fresh=" + Date.now();
+    if (fileMode && kind === "shard") url += "?snapshot=" + assetVersion;
+    const response = await fetch(url, {cache:kind === "case" ? "default" : "no-store", headers:{Accept:"application/json"}});
     if (!response.ok) throw new Error(`Public data request failed (${response.status}).`);
     return response.json();
   }
