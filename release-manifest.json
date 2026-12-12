@@ -1,8 +1,8 @@
 {
   "schema": "car-wash-public-release-manifest-v1",
-  "snapshot_id": "staging-20261212T023229-e224753e",
-  "generated_at": "2026-12-12T02:32:29.560501+00:00",
-  "case_count": 29,
+  "snapshot_id": "staging-20261212T023701-ceeb98d5",
+  "generated_at": "2026-12-12T02:37:01.829375+00:00",
+  "case_count": 28,
   "release_profile": "INTERNAL_FULL",
   "visibility": "local-editorial-preview-only",
   "production_deployment": "DISABLED",
@@ -37,7 +37,6 @@
     "case-4ede7f783a7ccfd3": "case-4ede7f783a7ccfd3-v-ee13796a0c2a",
     "case-65449b8391057437": "case-65449b8391057437-v-59913b1fb364",
     "case-d3a63b579b601b80": "case-d3a63b579b601b80-v-e151a62d9081",
-    "case-a6483fa8f15cdb49": "editorial-e09a5579ffbd4f19",
     "case-a2c5d4175195d023": "editorial-1ee192f8caa84010"
   },
   "case_removal_proofs": {
@@ -150,6 +149,11 @@
       "action": "WITHDRAW",
       "lifecycle_event_id": "lifecycle-b64e0933332d42bd",
       "expected_public_version": "editorial-f4f0d06956454fa9"
+    },
+    "case-a6483fa8f15cdb49": {
+      "action": "WITHDRAW",
+      "lifecycle_event_id": "lifecycle-d79f03a2fb434012",
+      "expected_public_version": "editorial-e09a5579ffbd4f19"
     }
   },
   "site_revision_id": "site-revision-c2bddf74fe456c36-b20016e5",
@@ -247,13 +251,13 @@
   "public_index": {
     "schema": "car-wash-public-index-manifest-v1",
     "path": "public-data/manifest.json",
-    "active_public_count": 29,
+    "active_public_count": 28,
     "shard_count": 1,
     "delta": {
-      "changed_public_ids": [
-        "case-c3ae44e1421b"
+      "changed_public_ids": [],
+      "removed_public_ids": [
+        "case-ff03cf75659e"
       ],
-      "removed_public_ids": [],
       "changed_shards": [
         "index/0000.json"
       ]
@@ -290,5 +294,6 @@
     "assets/case-d3a63b579b60-current-mismatch-tulalip.jpg": "aeb7da47694070acc057f14ae17394944afabd1b19269279839d2c5a8595ab3b",
     "assets/case-ff03cf75659e-yakama-riparian.svg": "82c691ee78c1c6df6126a422a14a597ae3a5244ba2d57e101508a8fe1a2850ed",
     "assets/case-c3ae44e1421b-paris-cooling.svg": "5433be3fd1ef0d2e370f2b2d84b2359202a8701141122e5ca8776033b4cad8d2"
-  }
+  },
+  "previous_snapshot_id": "staging-20261212T023229-e224753e"
 }

@@ -1598,24 +1598,6 @@
     "width": 960
   },
   {
-    "alt_text": "Illustration of a restored riparian landscape with native vegetation and water.",
-    "asset_id": "asset-case-ff03cf75659e",
-    "asset_role": "CARD",
-    "attribution": "Local CAR-WASH generated illustration; not a documentary photograph.",
-    "case_id": "case-ff03cf75659e",
-    "focal_point": "center",
-    "height": 900,
-    "last_verified_at": "2026-11-16T22:14:02.568914+00:00",
-    "license_name": "PROJECT_GENERATED",
-    "license_url": null,
-    "mime_type": "image/svg+xml",
-    "public_export_path": "assets/case-ff03cf75659e-yakama-riparian.svg",
-    "rights_status": "GENERATED_FALLBACK",
-    "sha256": "82c691ee78c1c6df6126a422a14a597ae3a5244ba2d57e101508a8fe1a2850ed",
-    "source_url": null,
-    "width": 1600
-  },
-  {
     "alt_text": "Illustration of shaded urban cooling streets and planted public space.",
     "asset_id": "asset-case-c3ae44e1421b",
     "asset_role": "CARD",
