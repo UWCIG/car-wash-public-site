@@ -1616,24 +1616,6 @@
     "width": 1600
   },
   {
-    "alt_text": "Illustration of a restored shoreline with planted edge protection and waves.",
-    "asset_id": "asset-case-b4c7ff13c6f3",
-    "asset_role": "CARD",
-    "attribution": "Local CAR-WASH generated illustration; not a documentary photograph.",
-    "case_id": "case-b4c7ff13c6f3",
-    "focal_point": "center",
-    "height": 900,
-    "last_verified_at": "2026-11-16T22:14:02.569657+00:00",
-    "license_name": "PROJECT_GENERATED",
-    "license_url": null,
-    "mime_type": "image/svg+xml",
-    "public_export_path": "assets/case-b4c7ff13c6f3-powell-shoreline.svg",
-    "rights_status": "GENERATED_FALLBACK",
-    "sha256": "d5cd8e22cd958beef193ab0a8c2df65c4c34cd71e337c693b1acd065317f7d25",
-    "source_url": null,
-    "width": 1600
-  },
-  {
     "alt_text": "Illustration of a wildfire-resilient utility and forest-edge landscape.",
     "asset_id": "asset-case-fdb8b0cdf978",
     "asset_role": "CARD",
