@@ -1,12 +1,12 @@
 {
-  "snapshot_id": "staging-20261212T013314-49dce179",
-  "previous_snapshot_id": "staging-20261212T013314-bf0bc3b9",
+  "snapshot_id": "staging-20261212T023229-e224753e",
+  "previous_snapshot_id": "staging-20261212T013314-49dce179",
   "dataset_version": "car-wash-v3-7-3",
   "product_version": "3.7.3",
-  "public_ui_fingerprint": "303235efa15028cb9f95b2248a03ca436b0394004608461077bbfb46881d87a9",
-  "created_at": "2026-12-12T01:33:14.707258+00:00",
-  "activated_at": "2026-12-12T01:33:14.707258+00:00",
-  "case_count": 28,
+  "public_ui_fingerprint": "6c9f4ff6046392afe3210afa63bcd56387b0b0b102d86e9aacafd5548a966268",
+  "created_at": "2026-12-12T02:32:29.560501+00:00",
+  "activated_at": "2026-12-12T02:32:29.560501+00:00",
+  "case_count": 29,
   "release_profile": "INTERNAL_FULL",
   "asset_mode": "INTERNAL_REFERENCE_OR_GENERATED",
   "asset_generator_version": null,
@@ -14,7 +14,7 @@
   "visibility": "local-editorial-preview-only",
   "production_deployment": "DISABLED",
   "approval_boundary": "Internal editorial preview only; human review and publication approval are still required.",
-  "source_commit_sha": "34c86e7385ca485328b1264a0d65590cd18a7f13",
+  "source_commit_sha": "6aa413557a60d3056f7b00f4c036c8c94564cad7",
   "public_schema_version": "public-case-copy-v1",
   "taxonomy_version": "case-taxonomy-v1",
   "render_mode": "INTERNAL_STAGING",
@@ -247,7 +247,8 @@
     "case-4ede7f783a7ccfd3": "case-4ede7f783a7ccfd3-v-ee13796a0c2a",
     "case-65449b8391057437": "case-65449b8391057437-v-59913b1fb364",
     "case-d3a63b579b601b80": "case-d3a63b579b601b80-v-e151a62d9081",
-    "case-a6483fa8f15cdb49": "editorial-e09a5579ffbd4f19"
+    "case-a6483fa8f15cdb49": "editorial-e09a5579ffbd4f19",
+    "case-a2c5d4175195d023": "editorial-1ee192f8caa84010"
   },
   "primary_collection": "Washington and Pacific Northwest",
   "external_collection": "Transferable Examples from Other Regions",
@@ -255,13 +256,13 @@
   "public_index": {
     "schema": "car-wash-public-index-manifest-v1",
     "path": "public-data/manifest.json",
-    "active_public_count": 28,
+    "active_public_count": 29,
     "shard_count": 1,
     "delta": {
-      "changed_public_ids": [],
-      "removed_public_ids": [
-        "case-fdb8b0cdf978"
+      "changed_public_ids": [
+        "case-c3ae44e1421b"
       ],
+      "removed_public_ids": [],
       "changed_shards": [
         "index/0000.json"
       ]

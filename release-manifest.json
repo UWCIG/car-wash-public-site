@@ -1,8 +1,8 @@
 {
   "schema": "car-wash-public-release-manifest-v1",
-  "snapshot_id": "staging-20261212T013314-49dce179",
-  "generated_at": "2026-12-12T01:33:14.707258+00:00",
-  "case_count": 28,
+  "snapshot_id": "staging-20261212T023229-e224753e",
+  "generated_at": "2026-12-12T02:32:29.560501+00:00",
+  "case_count": 29,
   "release_profile": "INTERNAL_FULL",
   "visibility": "local-editorial-preview-only",
   "production_deployment": "DISABLED",
@@ -37,7 +37,8 @@
     "case-4ede7f783a7ccfd3": "case-4ede7f783a7ccfd3-v-ee13796a0c2a",
     "case-65449b8391057437": "case-65449b8391057437-v-59913b1fb364",
     "case-d3a63b579b601b80": "case-d3a63b579b601b80-v-e151a62d9081",
-    "case-a6483fa8f15cdb49": "editorial-e09a5579ffbd4f19"
+    "case-a6483fa8f15cdb49": "editorial-e09a5579ffbd4f19",
+    "case-a2c5d4175195d023": "editorial-1ee192f8caa84010"
   },
   "case_removal_proofs": {
     "case-11c6d184d7c59fbc": {
@@ -239,20 +240,20 @@
       }
     ]
   },
-  "source_commit_sha": "34c86e7385ca485328b1264a0d65590cd18a7f13",
+  "source_commit_sha": "6aa413557a60d3056f7b00f4c036c8c94564cad7",
   "public_schema_version": "public-case-copy-v1",
   "taxonomy_version": "case-taxonomy-v1",
   "render_mode": "INTERNAL_STAGING",
   "public_index": {
     "schema": "car-wash-public-index-manifest-v1",
     "path": "public-data/manifest.json",
-    "active_public_count": 28,
+    "active_public_count": 29,
     "shard_count": 1,
     "delta": {
-      "changed_public_ids": [],
-      "removed_public_ids": [
-        "case-fdb8b0cdf978"
+      "changed_public_ids": [
+        "case-c3ae44e1421b"
       ],
+      "removed_public_ids": [],
       "changed_shards": [
         "index/0000.json"
       ]
@@ -288,14 +289,6 @@
     "assets/case-65449b839105-current-006-yakama.jpg": "d887ec17cdcfa7bb4a21df95b5017881d655151610f665270800bebf11000742",
     "assets/case-d3a63b579b60-current-mismatch-tulalip.jpg": "aeb7da47694070acc057f14ae17394944afabd1b19269279839d2c5a8595ab3b",
     "assets/case-ff03cf75659e-yakama-riparian.svg": "82c691ee78c1c6df6126a422a14a597ae3a5244ba2d57e101508a8fe1a2850ed",
-    "assets/case-bcea2b291dd5-oasis-schoolyard.svg": "4436b7fa863e2c34dcea98fadb83a3b055d590d679c96119511df8fb8183531a",
-    "assets/case-b4c7ff13c6f3-powell-shoreline.svg": "d5cd8e22cd958beef193ab0a8c2df65c4c34cd71e337c693b1acd065317f7d25",
-    "assets/case-6099151569cc-portland-depaving.svg": "f2f1dcffb6615ef795a175ee9a9e3ecb18748ab829b7c49c475dd701fd2cee0a",
-    "assets/case-5d4fa7dff381-invasive-plants.svg": "6875629b9bb3a20620f5f430093d80af149470b9181120cc708b004dccbdbe93",
-    "assets/case-fdb8b0cdf978-wildfire-strategy.svg": "9066c58636525f53585278cfe0de16b2a4b314b29666df3da281cd1a6dee8092",
-    "assets/case-10c71b335a95-paris-cooling.svg": "5433be3fd1ef0d2e370f2b2d84b2359202a8701141122e5ca8776033b4cad8d2",
-    "assets/case-3e0c38127a7c-paris-cooling.svg": "5433be3fd1ef0d2e370f2b2d84b2359202a8701141122e5ca8776033b4cad8d2",
-    "assets/case-3c1b1b716837-paris-cooling.svg": "5433be3fd1ef0d2e370f2b2d84b2359202a8701141122e5ca8776033b4cad8d2"
-  },
-  "previous_snapshot_id": "staging-20261212T013314-bf0bc3b9"
+    "assets/case-c3ae44e1421b-paris-cooling.svg": "5433be3fd1ef0d2e370f2b2d84b2359202a8701141122e5ca8776033b4cad8d2"
+  }
 }
