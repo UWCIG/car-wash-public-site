@@ -1614,23 +1614,5 @@
     "sha256": "82c691ee78c1c6df6126a422a14a597ae3a5244ba2d57e101508a8fe1a2850ed",
     "source_url": null,
     "width": 1600
-  },
-  {
-    "alt_text": "Illustration of a wildfire-resilient utility and forest-edge landscape.",
-    "asset_id": "asset-case-fdb8b0cdf978",
-    "asset_role": "CARD",
-    "attribution": "Local CAR-WASH generated illustration; not a documentary photograph.",
-    "case_id": "case-fdb8b0cdf978",
-    "focal_point": "center",
-    "height": 900,
-    "last_verified_at": "2026-11-16T22:14:02.570790+00:00",
-    "license_name": "PROJECT_GENERATED",
-    "license_url": null,
-    "mime_type": "image/svg+xml",
-    "public_export_path": "assets/case-fdb8b0cdf978-wildfire-strategy.svg",
-    "rights_status": "GENERATED_FALLBACK",
-    "sha256": "9066c58636525f53585278cfe0de16b2a4b314b29666df3da281cd1a6dee8092",
-    "source_url": null,
-    "width": 1600
   }
 ]
