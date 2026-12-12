@@ -1,13 +1,13 @@
 {
   "meta": {
-    "snapshot_id": "staging-20261212T023701-ceeb98d5",
-    "previous_snapshot_id": "staging-20261212T023229-e224753e",
+    "snapshot_id": "staging-20261212T025619-f0202660",
+    "previous_snapshot_id": "staging-20261212T023701-ceeb98d5",
     "dataset_version": "car-wash-v3-7-3",
     "product_version": "3.7.3",
     "public_ui_fingerprint": "6c9f4ff6046392afe3210afa63bcd56387b0b0b102d86e9aacafd5548a966268",
-    "created_at": "2026-12-12T02:37:01.829375+00:00",
-    "activated_at": "2026-12-12T02:37:01.829375+00:00",
-    "case_count": 28,
+    "created_at": "2026-12-12T02:56:19.464646+00:00",
+    "activated_at": "2026-12-12T02:56:19.464646+00:00",
+    "case_count": 27,
     "release_profile": "INTERNAL_FULL",
     "asset_mode": "INTERNAL_REFERENCE_OR_GENERATED",
     "asset_generator_version": null,
@@ -15,7 +15,7 @@
     "visibility": "local-editorial-preview-only",
     "production_deployment": "DISABLED",
     "approval_boundary": "Internal editorial preview only; human review and publication approval are still required.",
-    "source_commit_sha": "6aa413557a60d3056f7b00f4c036c8c94564cad7",
+    "source_commit_sha": "3c2e115a0be1c09493fb02593f3eaaf88213812b",
     "public_schema_version": "public-case-copy-v1",
     "taxonomy_version": "case-taxonomy-v1",
     "render_mode": "INTERNAL_STAGING",
@@ -223,6 +223,11 @@
         "action": "WITHDRAW",
         "lifecycle_event_id": "lifecycle-d79f03a2fb434012",
         "expected_public_version": "editorial-e09a5579ffbd4f19"
+      },
+      "case-a2c5d4175195d023": {
+        "action": "WITHDRAW",
+        "lifecycle_event_id": "lifecycle-8ce7adac5fc2428a",
+        "expected_public_version": "editorial-1ee192f8caa84010"
       }
     },
     "exact_case_versions": {
@@ -252,8 +257,7 @@
       "case-692e73b7e6518e1e": "case-692e73b7e6518e1e-v-48200155e4c0",
       "case-4ede7f783a7ccfd3": "case-4ede7f783a7ccfd3-v-ee13796a0c2a",
       "case-65449b8391057437": "case-65449b8391057437-v-59913b1fb364",
-      "case-d3a63b579b601b80": "case-d3a63b579b601b80-v-e151a62d9081",
-      "case-a2c5d4175195d023": "editorial-1ee192f8caa84010"
+      "case-d3a63b579b601b80": "case-d3a63b579b601b80-v-e151a62d9081"
     },
     "primary_collection": "Washington and Pacific Northwest",
     "external_collection": "Transferable Examples from Other Regions",
@@ -261,12 +265,12 @@
     "public_index": {
       "schema": "car-wash-public-index-manifest-v1",
       "path": "public-data/manifest.json",
-      "active_public_count": 28,
+      "active_public_count": 27,
       "shard_count": 1,
       "delta": {
         "changed_public_ids": [],
         "removed_public_ids": [
-          "case-ff03cf75659e"
+          "case-c3ae44e1421b"
         ],
         "changed_shards": [
           "index/0000.json"
@@ -3163,73 +3167,6 @@
           "bytes": 51718
         }
       ]
-    },
-    {
-      "title": "Presidential Declaration Amendment of a Major Disaster for the OGLALA SIOUX TRIBE",
-      "summary": "This document is a Presidential Declaration amending a Major Disaster for the Oglala Sioux Tribe. The declaration provides federal assistance to the tribe due to emergency conditions resulting from severe storms, flooding, landslides, and mudslides in South Dakota.",
-      "location": "",
-      "region": "",
-      "hazards": [
-        "FLOODING_HEAVY_PRECIPITATION"
-      ],
-      "themes": [
-        "WATER"
-      ],
-      "climate_mechanism": "",
-      "adaptation_action": "",
-      "implementation_stage": "Planning and design",
-      "outcomes": [],
-      "transferability": "",
-      "limitations": "No measured outcome may be claimed unless the original source reports it.",
-      "last_source_checked_at": "",
-      "source_url": "https://www.federalregister.gov/documents/2026/10/26/2026-21769/presidential-declaration-amendment-of-a-major-disaster-for-the-oglala-sioux-tribe",
-      "image_url": "",
-      "image_attribution": "",
-      "image_focal_point": "center",
-      "lead_organization": "",
-      "partners": [
-        "Not yet recorded"
-      ],
-      "public_id": "case-c3ae44e1421b",
-      "slug": "case-c3ae44e1421b",
-      "collection": "Transferable Examples from Other Regions",
-      "reported_outcomes": [],
-      "region_tags": [
-        "UNITED_STATES_OTHER"
-      ],
-      "location_types": [
-        "TRIBAL_NATION"
-      ],
-      "geographic_scale": "REGIONAL",
-      "adaptation_strategies": [
-        "EMERGENCY_PREPAREDNESS_RESPONSE"
-      ],
-      "lead_organization_types": [
-        "MULTI_PARTNER"
-      ],
-      "partner_organization_types": [],
-      "public_copy_version": "public-copy-draft-v2",
-      "taxonomy_version": "case-taxonomy-v1",
-      "claim_status": "NOT_EVALUATED",
-      "preview_target": false,
-      "latitude": null,
-      "longitude": null,
-      "location_precision": "UNRESOLVED",
-      "coordinate_status": "NEEDS_LOCATION_REVIEW",
-      "primary_hazard": "OTHER_ADAPTATION",
-      "map_visible": true,
-      "hazard_label": "Other adaptation",
-      "hazard_color": "#7A8492",
-      "display_order": 29,
-      "asset_filename": "case-c3ae44e1421b-paris-cooling.svg",
-      "asset_alt": "Illustration of shaded urban cooling streets and planted public space.",
-      "asset_attribution": "Local CAR-WASH generated illustration; not a documentary photograph.",
-      "asset_license": "PROJECT_GENERATED",
-      "asset_width": 1600,
-      "asset_height": 900,
-      "asset_focal_point": "center",
-      "asset_checksum": "5433be3fd1ef0d2e370f2b2d84b2359202a8701141122e5ca8776033b4cad8d2",
-      "asset_variants": []
     }
   ]
 }

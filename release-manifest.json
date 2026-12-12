@@ -1,8 +1,8 @@
 {
   "schema": "car-wash-public-release-manifest-v1",
-  "snapshot_id": "staging-20261212T023701-ceeb98d5",
-  "generated_at": "2026-12-12T02:37:01.829375+00:00",
-  "case_count": 28,
+  "snapshot_id": "staging-20261212T025619-f0202660",
+  "generated_at": "2026-12-12T02:56:19.464646+00:00",
+  "case_count": 27,
   "release_profile": "INTERNAL_FULL",
   "visibility": "local-editorial-preview-only",
   "production_deployment": "DISABLED",
@@ -36,8 +36,7 @@
     "case-692e73b7e6518e1e": "case-692e73b7e6518e1e-v-48200155e4c0",
     "case-4ede7f783a7ccfd3": "case-4ede7f783a7ccfd3-v-ee13796a0c2a",
     "case-65449b8391057437": "case-65449b8391057437-v-59913b1fb364",
-    "case-d3a63b579b601b80": "case-d3a63b579b601b80-v-e151a62d9081",
-    "case-a2c5d4175195d023": "editorial-1ee192f8caa84010"
+    "case-d3a63b579b601b80": "case-d3a63b579b601b80-v-e151a62d9081"
   },
   "case_removal_proofs": {
     "case-11c6d184d7c59fbc": {
@@ -154,6 +153,11 @@
       "action": "WITHDRAW",
       "lifecycle_event_id": "lifecycle-d79f03a2fb434012",
       "expected_public_version": "editorial-e09a5579ffbd4f19"
+    },
+    "case-a2c5d4175195d023": {
+      "action": "WITHDRAW",
+      "lifecycle_event_id": "lifecycle-8ce7adac5fc2428a",
+      "expected_public_version": "editorial-1ee192f8caa84010"
     }
   },
   "site_revision_id": "site-revision-c2bddf74fe456c36-b20016e5",
@@ -244,19 +248,19 @@
       }
     ]
   },
-  "source_commit_sha": "6aa413557a60d3056f7b00f4c036c8c94564cad7",
+  "source_commit_sha": "3c2e115a0be1c09493fb02593f3eaaf88213812b",
   "public_schema_version": "public-case-copy-v1",
   "taxonomy_version": "case-taxonomy-v1",
   "render_mode": "INTERNAL_STAGING",
   "public_index": {
     "schema": "car-wash-public-index-manifest-v1",
     "path": "public-data/manifest.json",
-    "active_public_count": 28,
+    "active_public_count": 27,
     "shard_count": 1,
     "delta": {
       "changed_public_ids": [],
       "removed_public_ids": [
-        "case-ff03cf75659e"
+        "case-c3ae44e1421b"
       ],
       "changed_shards": [
         "index/0000.json"
@@ -295,5 +299,5 @@
     "assets/case-ff03cf75659e-yakama-riparian.svg": "82c691ee78c1c6df6126a422a14a597ae3a5244ba2d57e101508a8fe1a2850ed",
     "assets/case-c3ae44e1421b-paris-cooling.svg": "5433be3fd1ef0d2e370f2b2d84b2359202a8701141122e5ca8776033b4cad8d2"
   },
-  "previous_snapshot_id": "staging-20261212T023229-e224753e"
+  "previous_snapshot_id": "staging-20261212T023701-ceeb98d5"
 }
